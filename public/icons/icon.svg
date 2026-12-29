@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1A2542"/>
+      <stop offset="100%" stop-color="#0A0E1A"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" stroke="url(#gold)" stroke-width="18" stroke-opacity="0.95"/>
+  <circle cx="256" cy="256" r="168" stroke="url(#accent)" stroke-width="7" stroke-dasharray="22 14" stroke-opacity="0.75"/>
+  <path d="M256 108L295 198L392 208L319 272L340 368L256 318L172 368L193 272L120 208L217 198L256 108Z" fill="url(#gold)" stroke="#0A0E1A" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M256 206L290 256L256 306L222 256L256 206Z" fill="#0A0E1A"/>
+  <circle cx="256" cy="256" r="14" fill="#22D3EE"/>
+</svg>

@@ -1,0 +1,329 @@
+{
+  "updatedAt": "2026-12-29T22:14:38.675Z",
+  "source": "supercell-live",
+  "active": [
+    {
+      "uid": "active-1-15001378",
+      "slotId": 1,
+      "slotName": "brawlBall",
+      "startTime": "2026-12-29T08:00:00.000Z",
+      "endTime": "2026-12-30T08:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001378,
+        "name": "Human Nature",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001378.png",
+        "credit": null,
+        "link": null,
+        "environmentName": null,
+        "gameMode": {
+          "id": 0,
+          "name": "brawlBall",
+          "color": "#22D3EE",
+          "bgColor": "#22D3EE",
+          "imageUrl": ""
+        }
+      }
+    },
+    {
+      "uid": "active-2-15001012",
+      "slotId": 2,
+      "slotName": "soloShowdown",
+      "startTime": "2026-12-29T20:00:00.000Z",
+      "endTime": "2026-12-30T20:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001012,
+        "name": "Crystal Eye Castle",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001012.png",
+        "credit": "Tevolozza",
+        "link": "https://brawlify.com/maps/15001012",
+        "environmentName": "Loveswampshowdown",
+        "gameMode": {
+          "id": 48000006,
+          "name": "Solo Showdown",
+          "color": "#91e136",
+          "bgColor": "#81d621",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000006.png"
+        }
+      }
+    },
+    {
+      "uid": "active-3-15000115",
+      "slotId": 3,
+      "slotName": "gemGrab",
+      "startTime": "2026-12-29T00:00:00.000Z",
+      "endTime": "2026-12-30T00:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15000115,
+        "name": "Double Swoosh",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000115.png",
+        "credit": "benci",
+        "link": "https://brawlify.com/maps/15000115",
+        "environmentName": "Loveswamp",
+        "gameMode": {
+          "id": 48000000,
+          "name": "Gem Grab",
+          "color": "#d852ff",
+          "bgColor": "#9a3df3",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000000.png"
+        }
+      }
+    },
+    {
+      "uid": "active-4-15001383",
+      "slotId": 4,
+      "slotName": "hotZone",
+      "startTime": "2026-12-29T18:00:00.000Z",
+      "endTime": "2026-12-30T18:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001383,
+        "name": "Sunken harbor",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001383.png",
+        "credit": null,
+        "link": null,
+        "environmentName": null,
+        "gameMode": {
+          "id": 0,
+          "name": "hotZone",
+          "color": "#22D3EE",
+          "bgColor": "#22D3EE",
+          "imageUrl": ""
+        }
+      }
+    },
+    {
+      "uid": "active-5-15001013",
+      "slotId": 5,
+      "slotName": "duoShowdown",
+      "startTime": "2026-12-29T20:00:00.000Z",
+      "endTime": "2026-12-30T20:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001013,
+        "name": "Crystal Eye Castle",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001013.png",
+        "credit": "Tevolozza",
+        "link": "https://brawlify.com/maps/15001013",
+        "environmentName": "Loveswampshowdown",
+        "gameMode": {
+          "id": 48000009,
+          "name": "Duo Showdown",
+          "color": "#91e136",
+          "bgColor": "#81d621",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000009.png"
+        }
+      }
+    },
+    {
+      "uid": "active-6-15000368",
+      "slotId": 6,
+      "slotName": "knockout",
+      "startTime": "2026-12-29T02:00:00.000Z",
+      "endTime": "2026-12-30T02:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15000368,
+        "name": "Belles Rock",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000368.png",
+        "credit": null,
+        "link": "https://brawlify.com/maps/15000368",
+        "environmentName": "Windstock",
+        "gameMode": {
+          "id": 48000020,
+          "name": "Knockout",
+          "color": "#fd9b0e",
+          "bgColor": "#f7831c",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000020.png"
+        }
+      }
+    },
+    {
+      "uid": "active-8-15001296",
+      "slotId": 8,
+      "slotName": "superHockey",
+      "startTime": "2026-12-29T08:00:00.000Z",
+      "endTime": "2027-01-05T08:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001296,
+        "name": "Puck City",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001296.png",
+        "credit": null,
+        "link": null,
+        "environmentName": null,
+        "gameMode": {
+          "id": 0,
+          "name": "superHockey",
+          "color": "#22D3EE",
+          "bgColor": "#22D3EE",
+          "imageUrl": ""
+        }
+      }
+    },
+    {
+      "uid": "active-15-15001393",
+      "slotId": 15,
+      "slotName": "bounty",
+      "startTime": "2026-12-29T16:00:00.000Z",
+      "endTime": "2026-12-30T16:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001393,
+        "name": "Endothermic Shift",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001393.png",
+        "credit": null,
+        "link": null,
+        "environmentName": null,
+        "gameMode": {
+          "id": 0,
+          "name": "bounty",
+          "color": "#22D3EE",
+          "bgColor": "#22D3EE",
+          "imageUrl": ""
+        }
+      }
+    },
+    {
+      "uid": "active-33-15001222",
+      "slotId": 33,
+      "slotName": "airHockey",
+      "startTime": "2026-12-29T10:00:00.000Z",
+      "endTime": "2026-12-30T10:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001222,
+        "name": "Cabin Fever",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001222.png",
+        "credit": "beholder of worlds",
+        "link": "https://brawlify.com/maps/15001222",
+        "environmentName": "Airhockey",
+        "gameMode": {
+          "id": 48000045,
+          "name": "Brawl Hockey",
+          "color": "#9ab1fd",
+          "bgColor": "#8ca0e0",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000045.png"
+        }
+      }
+    },
+    {
+      "uid": "active-39-15001014",
+      "slotId": 39,
+      "slotName": "trioShowdown",
+      "startTime": "2026-12-29T20:00:00.000Z",
+      "endTime": "2026-12-30T20:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001014,
+        "name": "Crystal Eye Castle",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001014.png",
+        "credit": "Tevolozza",
+        "link": "https://brawlify.com/maps/15001014",
+        "environmentName": "Loveswampshowdown",
+        "gameMode": {
+          "id": 48000038,
+          "name": "Trio Showdown",
+          "color": "#91e136",
+          "bgColor": "#81d621",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000038.png"
+        }
+      }
+    },
+    {
+      "uid": "active-41-15000997",
+      "slotId": 41,
+      "slotName": "brawlArena",
+      "startTime": "2026-12-29T14:00:00.000Z",
+      "endTime": "2026-12-30T14:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15000997,
+        "name": "Mirage Arena",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000997.png",
+        "credit": null,
+        "link": "https://brawlify.com/maps/15000997",
+        "environmentName": "Loveswampislandshowdown",
+        "gameMode": {
+          "id": 48000048,
+          "name": "Brawl Arena",
+          "color": "#24d6ff",
+          "bgColor": "#24d6ff",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000048.png"
+        }
+      }
+    },
+    {
+      "uid": "active-43-15001049",
+      "slotId": 43,
+      "slotName": "deathmatch5v5",
+      "startTime": "2026-12-29T12:00:00.000Z",
+      "endTime": "2026-12-30T12:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001049,
+        "name": "Hee Hee",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001049.png",
+        "credit": "Daving",
+        "link": "https://brawlify.com/maps/15001049",
+        "environmentName": "Windstockislandshowdown",
+        "gameMode": {
+          "id": 48000031,
+          "name": "Wipeout 5v5",
+          "color": "#24d6ff",
+          "bgColor": "#00cfff",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000031.png"
+        }
+      }
+    },
+    {
+      "uid": "active-42-15000387",
+      "slotId": 42,
+      "slotName": "basketBrawl",
+      "startTime": "2026-12-29T04:00:00.000Z",
+      "endTime": "2026-12-30T04:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15000387,
+        "name": "Turnover",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000387.png",
+        "credit": null,
+        "link": "https://brawlify.com/maps/15000387",
+        "environmentName": "Rooftop",
+        "gameMode": {
+          "id": 48000022,
+          "name": "Basket Brawl",
+          "color": "#2fc4f9",
+          "bgColor": "#2fc4f9",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000022.png"
+        }
+      }
+    },
+    {
+      "uid": "active-55-15001102",
+      "slotId": 55,
+      "slotName": "knockout5V5",
+      "startTime": "2026-12-29T22:00:00.000Z",
+      "endTime": "2026-12-30T00:00:00.000Z",
+      "predicted": false,
+      "map": {
+        "id": 15001102,
+        "name": "Journey Of A Thousand Steps",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001102.png",
+        "credit": "Declan",
+        "link": "https://brawlify.com/maps/15001102",
+        "environmentName": "Loveswampislandshowdown",
+        "gameMode": {
+          "id": 48000035,
+          "name": "Knockout 5v5",
+          "color": "#fd9b0e",
+          "bgColor": "#f7831c",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000035.png"
+        }
+      }
+    }
+  ],
+  "upcoming": []
+}

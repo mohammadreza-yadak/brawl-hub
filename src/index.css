@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-canvas: #0A0E1A;
+  --color-surface: #131A2E;
+  --color-surface-elevated: #1A233D;
+  --color-gold: #FACC15;
+  --color-cyan: #22D3EE;
+  --color-hyper: #A855F7;
+}
+
+:root {
+  color-scheme: dark;
+  --scrollbar-thumb: rgba(148, 163, 184, 0.35);
+  --scrollbar-track: #0A0E1A;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: #0A0E1A;
+  color: #f1f5f9;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: thin;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: #0A0E1A;
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% -10%, rgba(34, 211, 238, 0.08), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 85% 0%, rgba(250, 204, 21, 0.06), transparent 55%);
+  overflow-x: clip;
+}
+
+/* Native <dialog> modal scroll containment (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+  margin: auto;
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  max-width: 100vw;
+  max-height: 100dvh;
+}
+
+dialog::backdrop {
+  background: rgba(4, 7, 16, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Horizontal pill scroller with subtle or hidden scrollbar */
+.pill-scroller {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+@supports not (scrollbar-width: none) {
+  .pill-scroller::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Styled scrollbar for modal interiors */
+.custom-scroll {
+  --scrollbar-thumb: rgba(148, 163, 184, 0.38);
+  --scrollbar-track: rgba(10, 14, 26, 0.4);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: thin;
+}
+
+@supports not (scrollbar-color: auto) {
+  html,
+  .custom-scroll {
+    scrollbar-width: auto;
+  }
+
+  html::-webkit-scrollbar,
+  .custom-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  html::-webkit-scrollbar-thumb,
+  .custom-scroll::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 9999px;
+  }
+
+  html::-webkit-scrollbar-track,
+  .custom-scroll::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+/* Safe area bottom padding for mobile PWA */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.mb-nav-safe {
+  padding-bottom: calc(5.25rem + env(safe-area-inset-bottom));
+}
+
+/* Crisp tabular digits for countdown timers */
+.tabular-nums-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle shimmer skeleton */
+@keyframes brawl-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.04) 25%,
+    rgba(255, 255, 255, 0.1) 50%,
+    rgba(255, 255, 255, 0.04) 75%
+  );
+  background-size: 200% 100%;
+  animation: brawl-shimmer 1.6s ease-in-out infinite;
+}
