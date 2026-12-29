@@ -1,0 +1,79 @@
+name: Build Android APK & Publish Release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['main']
+    paths:
+      - 'android/**'
+      - 'capacitor.config.json'
+      - '.github/workflows/build-apk.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Setup Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build web assets
+        run: npm run build
+        env:
+          VITE_BASE_PATH: './'
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
+
+      - name: Build Debug APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Copy APK with friendly name
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk brawl-hub-v1.0.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: brawl-hub-v1.0-apk
+          path: brawl-hub-v1.0.apk
+
+      - name: Publish APK to GitHub Release v1.0.0
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: 'براول هاب v1.0 (نسخه اندروید APK)'
+          body: |
+            فایل نصبی اندروید اپلیکیشن **براول هاب (Brawl Hub v1.0)** آماده دانلود و نصب مستقیم روی گوشی است.
+
+            ### ویژگی‌ها:
+            - مپ‌های لایو با تایمر زنده و ترکیب‌های برنده
+            - دستیار رنکد (۳ سطح رنک) + کانترپیک سریع
+            - پروفایل حرفه‌ای براولرها با بیلد، هایپرشارژ و نکات طلایی
+            - آرشیو روزانه استار پارک (به‌روزرسانی خودکار از سرور آنلاین)
+            - نصب سریع روی اندروید (بدون نیاز به مرورگر)
+          files: brawl-hub-v1.0.apk
+          draft: false
+          prerelease: false

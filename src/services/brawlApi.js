@@ -27,8 +27,10 @@ export function clearBrawlCache() {
 
 function isLocalProxyEnvironment() {
   if (typeof window === 'undefined') return false;
+  if (window.Capacitor?.isNativePlatform?.()) return false;
   const host = window.location.hostname;
-  return host === 'localhost' || host === '127.0.0.1';
+  const port = window.location.port;
+  return (host === 'localhost' || host === '127.0.0.1') && Boolean(port);
 }
 
 function resolveAssetUrl(url) {
@@ -269,23 +271,33 @@ async function tryFetchSupercellRotation(mapsList) {
 }
 
 async function tryFetchStaticLiveEvents() {
-  try {
-    const res = await fetch(`./data/live-events.json?t=${Date.now()}`, {
-      cache: 'no-store',
-    });
-    if (!res.ok) return null;
-    const json = await res.json();
-    const active = Array.isArray(json?.active) ? json.active : [];
-    const upcoming = Array.isArray(json?.upcoming) ? json.upcoming : [];
-    if (active.length === 0 && upcoming.length === 0) return null;
-    return {
-      active,
-      upcoming,
-      source: json?.source || 'github-live',
-    };
-  } catch {
-    return null;
+  const isNative =
+    typeof window !== 'undefined' && window.Capacitor?.isNativePlatform?.();
+  const urls = isNative
+    ? [
+        `https://mohammadreza-yadak.github.io/brawl-hub/data/live-events.json?t=${Date.now()}`,
+        `./data/live-events.json?t=${Date.now()}`,
+      ]
+    : [`./data/live-events.json?t=${Date.now()}`];
+
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) continue;
+      const json = await res.json();
+      const active = Array.isArray(json?.active) ? json.active : [];
+      const upcoming = Array.isArray(json?.upcoming) ? json.upcoming : [];
+      if (active.length === 0 && upcoming.length === 0) continue;
+      return {
+        active,
+        upcoming,
+        source: json?.source || 'github-live',
+      };
+    } catch {
+      // Try next source
+    }
   }
+  return null;
 }
 
 export async function fetchEvents({ forceRefresh = false } = {}) {

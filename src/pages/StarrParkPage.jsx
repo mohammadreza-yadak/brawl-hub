@@ -44,12 +44,31 @@ export default function StarrParkPage({ brawlerIndex }) {
 
   useEffect(() => {
     let active = true;
-    fetch(`./data/starr-daily.json?t=${Date.now()}`, { cache: 'no-store' })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((json) => {
-        if (active && json?.dailyDispatch) setDailyData(json);
-      })
-      .catch(() => {});
+    const isNative =
+      typeof window !== 'undefined' && window.Capacitor?.isNativePlatform?.();
+    const urls = isNative
+      ? [
+          `https://mohammadreza-yadak.github.io/brawl-hub/data/starr-daily.json?t=${Date.now()}`,
+          `./data/starr-daily.json?t=${Date.now()}`,
+        ]
+      : [`./data/starr-daily.json?t=${Date.now()}`];
+
+    (async () => {
+      for (const url of urls) {
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) continue;
+          const json = await res.json();
+          if (active && json?.dailyDispatch) {
+            setDailyData(json);
+            return;
+          }
+        } catch {
+          // Try next URL
+        }
+      }
+    })();
+
     return () => {
       active = false;
     };
