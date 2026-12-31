@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T06:20:53.273Z",
+  "updatedAt": "2026-12-31T19:50:32.024Z",
   "source": "pool-fallback",
   "active": [
     {
       "uid": "active-1-15001171",
       "slotId": 1,
       "slotName": "Gem Grab",
-      "startTime": "2026-12-30T08:00:00.000Z",
-      "endTime": "2026-12-31T08:00:00.000Z",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001171,
@@ -29,8 +29,8 @@
       "uid": "active-2-15001213",
       "slotId": 2,
       "slotName": "Solo Showdown",
-      "startTime": "2026-12-30T08:00:00.000Z",
-      "endTime": "2026-12-31T08:00:00.000Z",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001213,
@@ -52,8 +52,8 @@
       "uid": "active-3-15000957",
       "slotId": 3,
       "slotName": "Duo Showdown",
-      "startTime": "2026-12-30T08:00:00.000Z",
-      "endTime": "2026-12-31T08:00:00.000Z",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15000957,
@@ -75,8 +75,8 @@
       "uid": "active-4-15001330",
       "slotId": 4,
       "slotName": "Brawl Ball",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001330,
@@ -98,8 +98,8 @@
       "uid": "active-5-15001018",
       "slotId": 5,
       "slotName": "Knockout",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001018,
@@ -167,8 +167,8 @@
       "uid": "active-8-15001176",
       "slotId": 8,
       "slotName": "Bounty",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001176,
@@ -215,8 +215,8 @@
       "uid": "upcoming-1-15001172",
       "slotId": 1,
       "slotName": "Gem Grab",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
+      "startTime": "2027-01-01T08:00:00.000Z",
+      "endTime": "2027-01-02T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001172,
@@ -238,8 +238,8 @@
       "uid": "upcoming-2-15001216",
       "slotId": 2,
       "slotName": "Solo Showdown",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
+      "startTime": "2027-01-01T08:00:00.000Z",
+      "endTime": "2027-01-02T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001216,
@@ -261,8 +261,8 @@
       "uid": "upcoming-3-15000960",
       "slotId": 3,
       "slotName": "Duo Showdown",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
+      "startTime": "2027-01-01T08:00:00.000Z",
+      "endTime": "2027-01-02T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15000960,
@@ -284,8 +284,8 @@
       "uid": "upcoming-4-15001331",
       "slotId": 4,
       "slotName": "Brawl Ball",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2027-01-01T16:00:00.000Z",
+      "endTime": "2027-01-02T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001331,
@@ -307,8 +307,8 @@
       "uid": "upcoming-5-15001019",
       "slotId": 5,
       "slotName": "Knockout",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2027-01-01T16:00:00.000Z",
+      "endTime": "2027-01-02T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001019,
@@ -376,8 +376,8 @@
       "uid": "upcoming-8-15001219",
       "slotId": 8,
       "slotName": "Bounty",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2027-01-01T16:00:00.000Z",
+      "endTime": "2027-01-02T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001219,
