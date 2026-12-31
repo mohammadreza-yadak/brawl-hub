@@ -1,222 +1,13 @@
 {
-  "updatedAt": "2026-12-30T19:30:51.933Z",
+  "updatedAt": "2026-12-31T06:20:53.273Z",
   "source": "pool-fallback",
   "active": [
     {
-      "uid": "active-1-15001123",
+      "uid": "active-1-15001171",
       "slotId": 1,
       "slotName": "Gem Grab",
       "startTime": "2026-12-30T08:00:00.000Z",
       "endTime": "2026-12-31T08:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001123,
-        "name": "Railroad Robbery",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001123.png",
-        "credit": "Mordeus",
-        "link": "https://brawlify.com/maps/15001123",
-        "environmentName": "Hub",
-        "gameMode": {
-          "id": 48000000,
-          "name": "Gem Grab",
-          "color": "#d852ff",
-          "bgColor": "#9a3df3",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000000.png"
-        }
-      }
-    },
-    {
-      "uid": "active-2-15001180",
-      "slotId": 2,
-      "slotName": "Solo Showdown",
-      "startTime": "2026-12-30T08:00:00.000Z",
-      "endTime": "2026-12-31T08:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001180,
-        "name": "North Park Station",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001180.png",
-        "credit": "Mordeus",
-        "link": "https://brawlify.com/maps/15001180",
-        "environmentName": "Hubshowdown",
-        "gameMode": {
-          "id": 48000006,
-          "name": "Solo Showdown",
-          "color": "#91e136",
-          "bgColor": "#81d621",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000006.png"
-        }
-      }
-    },
-    {
-      "uid": "active-3-15000954",
-      "slotId": 3,
-      "slotName": "Duo Showdown",
-      "startTime": "2026-12-30T08:00:00.000Z",
-      "endTime": "2026-12-31T08:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15000954,
-        "name": "Cavern Churn",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000954.png",
-        "credit": null,
-        "link": "https://brawlify.com/maps/15000954",
-        "environmentName": "Mortuaryshowdownhw",
-        "gameMode": {
-          "id": 48000009,
-          "name": "Duo Showdown",
-          "color": "#91e136",
-          "bgColor": "#81d621",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000009.png"
-        }
-      }
-    },
-    {
-      "uid": "active-4-15001312",
-      "slotId": 4,
-      "slotName": "Brawl Ball",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001312,
-        "name": "Triple Dribble",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001312.png",
-        "credit": null,
-        "link": "https://brawlify.com/maps/15001312",
-        "environmentName": "Bbarena",
-        "gameMode": {
-          "id": 48000005,
-          "name": "Brawl Ball",
-          "color": "#9ab1fd",
-          "bgColor": "#8ca0e0",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000005.png"
-        }
-      }
-    },
-    {
-      "uid": "active-5-15000882",
-      "slotId": 5,
-      "slotName": "Knockout",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15000882,
-        "name": "H For...",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000882.png",
-        "credit": null,
-        "link": "https://brawlify.com/maps/15000882",
-        "environmentName": "Hub",
-        "gameMode": {
-          "id": 48000020,
-          "name": "Knockout",
-          "color": "#fd9b0e",
-          "bgColor": "#f7831c",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000020.png"
-        }
-      }
-    },
-    {
-      "uid": "active-6-15001099",
-      "slotId": 6,
-      "slotName": "Heist",
-      "startTime": "2026-12-30T00:00:00.000Z",
-      "endTime": "2026-12-31T00:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001099,
-        "name": "Photic Doom",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001099.png",
-        "credit": "IzzyTheSilly",
-        "link": "https://brawlify.com/maps/15001099",
-        "environmentName": "Odditiesshop",
-        "gameMode": {
-          "id": 48000002,
-          "name": "Heist",
-          "color": "#d852ff",
-          "bgColor": "#d65cd3",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000002.png"
-        }
-      }
-    },
-    {
-      "uid": "active-7-15001269",
-      "slotId": 7,
-      "slotName": "Hot Zone",
-      "startTime": "2026-12-30T00:00:00.000Z",
-      "endTime": "2026-12-31T00:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001269,
-        "name": "Under Pressure",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001269.png",
-        "credit": "Wizcrasher",
-        "link": "https://brawlify.com/maps/15001269",
-        "environmentName": "Ghostmetro",
-        "gameMode": {
-          "id": 48000017,
-          "name": "Hot Zone",
-          "color": "#ff4343",
-          "bgColor": "#e33b50",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000017.png"
-        }
-      }
-    },
-    {
-      "uid": "active-8-15001175",
-      "slotId": 8,
-      "slotName": "Bounty",
-      "startTime": "2026-12-30T16:00:00.000Z",
-      "endTime": "2026-12-31T16:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001175,
-        "name": "Wall Hugging",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001175.png",
-        "credit": "Tevolozza",
-        "link": "https://brawlify.com/maps/15001175",
-        "environmentName": "Windstock",
-        "gameMode": {
-          "id": 48000003,
-          "name": "Bounty",
-          "color": "#24d6ff",
-          "bgColor": "#00cfff",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000003.png"
-        }
-      }
-    },
-    {
-      "uid": "active-9-15001055",
-      "slotId": 9,
-      "slotName": "Wipeout",
-      "startTime": "2026-12-30T00:00:00.000Z",
-      "endTime": "2026-12-31T00:00:00.000Z",
-      "predicted": true,
-      "map": {
-        "id": 15001055,
-        "name": "Twentyfive To Two",
-        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001055.png",
-        "credit": "PhotonWinz",
-        "link": "https://brawlify.com/maps/15001055",
-        "environmentName": "Odditiesshop",
-        "gameMode": {
-          "id": 48000025,
-          "name": "Wipeout",
-          "color": "#24d6ff",
-          "bgColor": "#00cfff",
-          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000025.png"
-        }
-      }
-    }
-  ],
-  "upcoming": [
-    {
-      "uid": "upcoming-1-15001171",
-      "slotId": 1,
-      "slotName": "Gem Grab",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001171,
@@ -235,11 +26,11 @@
       }
     },
     {
-      "uid": "upcoming-2-15001213",
+      "uid": "active-2-15001213",
       "slotId": 2,
       "slotName": "Solo Showdown",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
+      "startTime": "2026-12-30T08:00:00.000Z",
+      "endTime": "2026-12-31T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001213,
@@ -258,11 +49,11 @@
       }
     },
     {
-      "uid": "upcoming-3-15000957",
+      "uid": "active-3-15000957",
       "slotId": 3,
       "slotName": "Duo Showdown",
-      "startTime": "2026-12-31T08:00:00.000Z",
-      "endTime": "2027-01-01T08:00:00.000Z",
+      "startTime": "2026-12-30T08:00:00.000Z",
+      "endTime": "2026-12-31T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15000957,
@@ -281,11 +72,11 @@
       }
     },
     {
-      "uid": "upcoming-4-15001330",
+      "uid": "active-4-15001330",
       "slotId": 4,
       "slotName": "Brawl Ball",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2026-12-30T16:00:00.000Z",
+      "endTime": "2026-12-31T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001330,
@@ -304,11 +95,11 @@
       }
     },
     {
-      "uid": "upcoming-5-15001018",
+      "uid": "active-5-15001018",
       "slotId": 5,
       "slotName": "Knockout",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2026-12-30T16:00:00.000Z",
+      "endTime": "2026-12-31T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001018,
@@ -327,7 +118,7 @@
       }
     },
     {
-      "uid": "upcoming-6-15001169",
+      "uid": "active-6-15001169",
       "slotId": 6,
       "slotName": "Heist",
       "startTime": "2026-12-31T00:00:00.000Z",
@@ -350,7 +141,7 @@
       }
     },
     {
-      "uid": "upcoming-7-15001329",
+      "uid": "active-7-15001329",
       "slotId": 7,
       "slotName": "Hot Zone",
       "startTime": "2026-12-31T00:00:00.000Z",
@@ -373,11 +164,11 @@
       }
     },
     {
-      "uid": "upcoming-8-15001176",
+      "uid": "active-8-15001176",
       "slotId": 8,
       "slotName": "Bounty",
-      "startTime": "2026-12-31T16:00:00.000Z",
-      "endTime": "2027-01-01T16:00:00.000Z",
+      "startTime": "2026-12-30T16:00:00.000Z",
+      "endTime": "2026-12-31T16:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001176,
@@ -396,7 +187,7 @@
       }
     },
     {
-      "uid": "upcoming-9-15001056",
+      "uid": "active-9-15001056",
       "slotId": 9,
       "slotName": "Wipeout",
       "startTime": "2026-12-31T00:00:00.000Z",
@@ -409,6 +200,215 @@
         "credit": "Volt",
         "link": "https://brawlify.com/maps/15001056",
         "environmentName": "Mortuaryhw",
+        "gameMode": {
+          "id": 48000025,
+          "name": "Wipeout",
+          "color": "#24d6ff",
+          "bgColor": "#00cfff",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000025.png"
+        }
+      }
+    }
+  ],
+  "upcoming": [
+    {
+      "uid": "upcoming-1-15001172",
+      "slotId": 1,
+      "slotName": "Gem Grab",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001172,
+        "name": "Fortress Fall",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001172.png",
+        "credit": "Koolreaper",
+        "link": "https://brawlify.com/maps/15001172",
+        "environmentName": "Loveswamp",
+        "gameMode": {
+          "id": 48000000,
+          "name": "Gem Grab",
+          "color": "#d852ff",
+          "bgColor": "#9a3df3",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000000.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-2-15001216",
+      "slotId": 2,
+      "slotName": "Solo Showdown",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001216,
+        "name": "Starfruit Supernova",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001216.png",
+        "credit": "Koolreaper",
+        "link": "https://brawlify.com/maps/15001216",
+        "environmentName": "Loveswampshowdown",
+        "gameMode": {
+          "id": 48000006,
+          "name": "Solo Showdown",
+          "color": "#91e136",
+          "bgColor": "#81d621",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000006.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-3-15000960",
+      "slotId": 3,
+      "slotName": "Duo Showdown",
+      "startTime": "2026-12-31T08:00:00.000Z",
+      "endTime": "2027-01-01T08:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15000960,
+        "name": "Flying Fantasies",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000960.png",
+        "credit": "Mordeus",
+        "link": "https://brawlify.com/maps/15000960",
+        "environmentName": "Scrapyardshowdown",
+        "gameMode": {
+          "id": 48000009,
+          "name": "Duo Showdown",
+          "color": "#91e136",
+          "bgColor": "#81d621",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000009.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-4-15001331",
+      "slotId": 4,
+      "slotName": "Brawl Ball",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001331,
+        "name": "Pump It Up",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001331.png",
+        "credit": "unverable",
+        "link": "https://brawlify.com/maps/15001331",
+        "environmentName": "Bbarena",
+        "gameMode": {
+          "id": 48000005,
+          "name": "Brawl Ball",
+          "color": "#9ab1fd",
+          "bgColor": "#8ca0e0",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000005.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-5-15001019",
+      "slotId": 5,
+      "slotName": "Knockout",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001019,
+        "name": "Streets With No Name",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001019.png",
+        "credit": "PhotonWinz",
+        "link": "https://brawlify.com/maps/15001019",
+        "environmentName": "Hub",
+        "gameMode": {
+          "id": 48000020,
+          "name": "Knockout",
+          "color": "#fd9b0e",
+          "bgColor": "#f7831c",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000020.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-6-15001170",
+      "slotId": 6,
+      "slotName": "Heist",
+      "startTime": "2027-01-01T00:00:00.000Z",
+      "endTime": "2027-01-02T00:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001170,
+        "name": "Quintillion",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001170.png",
+        "credit": "unverable",
+        "link": "https://brawlify.com/maps/15001170",
+        "environmentName": "Windstock",
+        "gameMode": {
+          "id": 48000002,
+          "name": "Heist",
+          "color": "#d852ff",
+          "bgColor": "#d65cd3",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000002.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-7-15000292",
+      "slotId": 7,
+      "slotName": "Hot Zone",
+      "startTime": "2027-01-01T00:00:00.000Z",
+      "endTime": "2027-01-02T00:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15000292,
+        "name": "Open Business",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15000292.png",
+        "credit": "Mordeus",
+        "link": "https://brawlify.com/maps/15000292",
+        "environmentName": "Scrapyard",
+        "gameMode": {
+          "id": 48000017,
+          "name": "Hot Zone",
+          "color": "#ff4343",
+          "bgColor": "#e33b50",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000017.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-8-15001219",
+      "slotId": 8,
+      "slotName": "Bounty",
+      "startTime": "2026-12-31T16:00:00.000Z",
+      "endTime": "2027-01-01T16:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001219,
+        "name": "Watermelons",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001219.png",
+        "credit": "bcpk",
+        "link": "https://brawlify.com/maps/15001219",
+        "environmentName": "Ghostmetro",
+        "gameMode": {
+          "id": 48000003,
+          "name": "Bounty",
+          "color": "#24d6ff",
+          "bgColor": "#00cfff",
+          "imageUrl": "https://cdn.brawlify.com/game-modes/regular/48000003.png"
+        }
+      }
+    },
+    {
+      "uid": "upcoming-9-15001103",
+      "slotId": 9,
+      "slotName": "Wipeout",
+      "startTime": "2027-01-01T00:00:00.000Z",
+      "endTime": "2027-01-02T00:00:00.000Z",
+      "predicted": true,
+      "map": {
+        "id": 15001103,
+        "name": "Catacombs",
+        "imageUrl": "https://cdn.brawlify.com/maps/regular/15001103.png",
+        "credit": "BUKY",
+        "link": "https://brawlify.com/maps/15001103",
+        "environmentName": "Brawlywood",
         "gameMode": {
           "id": 48000025,
           "name": "Wipeout",
