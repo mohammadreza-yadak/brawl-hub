@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T06:13:23.832Z",
+  "updatedAt": "2027-01-02T13:49:43.726Z",
   "source": "pool-fallback",
   "active": [
     {
       "uid": "active-1-15001208",
       "slotId": 1,
       "slotName": "Gem Grab",
-      "startTime": "2027-01-01T08:00:00.000Z",
-      "endTime": "2027-01-02T08:00:00.000Z",
+      "startTime": "2027-01-02T08:00:00.000Z",
+      "endTime": "2027-01-03T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001208,
@@ -29,8 +29,8 @@
       "uid": "active-2-15001278",
       "slotId": 2,
       "slotName": "Solo Showdown",
-      "startTime": "2027-01-01T08:00:00.000Z",
-      "endTime": "2027-01-02T08:00:00.000Z",
+      "startTime": "2027-01-02T08:00:00.000Z",
+      "endTime": "2027-01-03T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001278,
@@ -52,8 +52,8 @@
       "uid": "active-3-15000966",
       "slotId": 3,
       "slotName": "Duo Showdown",
-      "startTime": "2027-01-01T08:00:00.000Z",
-      "endTime": "2027-01-02T08:00:00.000Z",
+      "startTime": "2027-01-02T08:00:00.000Z",
+      "endTime": "2027-01-03T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15000966,
@@ -215,8 +215,8 @@
       "uid": "upcoming-1-15001209",
       "slotId": 1,
       "slotName": "Gem Grab",
-      "startTime": "2027-01-02T08:00:00.000Z",
-      "endTime": "2027-01-03T08:00:00.000Z",
+      "startTime": "2027-01-03T08:00:00.000Z",
+      "endTime": "2027-01-04T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001209,
@@ -238,8 +238,8 @@
       "uid": "upcoming-2-15001281",
       "slotId": 2,
       "slotName": "Solo Showdown",
-      "startTime": "2027-01-02T08:00:00.000Z",
-      "endTime": "2027-01-03T08:00:00.000Z",
+      "startTime": "2027-01-03T08:00:00.000Z",
+      "endTime": "2027-01-04T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15001281,
@@ -261,8 +261,8 @@
       "uid": "upcoming-3-15000969",
       "slotId": 3,
       "slotName": "Duo Showdown",
-      "startTime": "2027-01-02T08:00:00.000Z",
-      "endTime": "2027-01-03T08:00:00.000Z",
+      "startTime": "2027-01-03T08:00:00.000Z",
+      "endTime": "2027-01-04T08:00:00.000Z",
       "predicted": true,
       "map": {
         "id": 15000969,
